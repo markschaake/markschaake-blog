@@ -2,7 +2,7 @@
 title: "Small Enough to Judge"
 description: "The ground under AI tooling moves every few months, so I build my own. The harness I run now answers what eforge left open - it hands models judgment only after the work has its own definition of done."
 pubDate: 2026-12-01
-draft: false
+draft: true
 llms: ["claude-opus-5-5"]
 tags: ["ai", "harness-engineering", "agentic-engineering", "thinking-layer"]
 ---
